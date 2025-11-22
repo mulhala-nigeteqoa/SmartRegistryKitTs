@@ -1,0 +1,2 @@
+# SmartRegistryKitTs
+Python script
